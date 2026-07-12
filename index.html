@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎉 TECHFEST 2026 🎉</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff6b6b,#feca57,#48dbfb,#6c5ce7);
+min-height:100vh;
+}
+
+header{
+text-align:center;
+padding:30px;
+color:white;
+}
+
+header h1{
+font-size:45px;
+}
+
+header p{
+font-size:20px;
+}
+
+.banner{
+text-align:center;
+font-size:80px;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+50%{transform:translateY(-10px);}
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.card{
+width:280px;
+padding:20px;
+border-radius:20px;
+color:white;
+cursor:pointer;
+transition:0.4s;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+transform:scale(1.08);
+}
+
+.card:nth-child(1){background:#ff7675;}
+.card:nth-child(2){background:#0984e3;}
+.card:nth-child(3){background:#00b894;}
+.card:nth-child(4){background:#e84393;}
+.card:nth-child(5){background:#fdcb6e;color:black;}
+.card:nth-child(6){background:#6c5ce7;}
+.card:nth-child(7){background:#2d3436;}
+
+.details{
+display:none;
+background:white;
+max-width:900px;
+margin:30px auto;
+padding:25px;
+border-radius:20px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:10px;
+background:#6c5ce7;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+#register{
+display:none;
+background:white;
+max-width:700px;
+margin:30px auto;
+padding:25px;
+border-radius:20px;
+}
+
+input,select{
+width:100%;
+padding:12px;
+margin:10px 0;
+}
+
+.success{
+display:none;
+text-align:center;
+background:white;
+max-width:600px;
+margin:30px auto;
+padding:30px;
+border-radius:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="banner">🎉🏆🎊🎈🎉</div>
+
+<h1>TECHFEST 2026 🚀</h1>
+
+<p>🏫 New Prince Shri Bhavani College of Engineering and Technology</p>
+
+<p>🌟 Learn • Compete • Win 🌟</p>
+
+</header>
+
+<div class="container">
+
+<div class="card" onclick="showEvent('Paper Presentation','Sunitha S','9876543210')">
+<h2>📄 Paper Presentation</h2>
+<p>👩 Sunitha S</p>
+</div>
+
+<div class="card" onclick="showEvent('Web Designing','Roshini A','9876543211')">
+<h2>💻 Web Designing</h2>
+<p>👩 Roshini A</p>
+</div>
+
+<div class="card" onclick="showEvent('Technical Quiz','Pavithra K','9876543212')">
+<h2>🧠 Technical Quiz</h2>
+<p>👩 Pavithra K</p>
+</div>
+
+<div class="card" onclick="showEvent('Connections','Prathisha M','9876543213')">
+<h2>🎤 Connections</h2>
+<p>👩 Prathisha M</p>
+</div>
+
+<div class="card" onclick="showEvent('Poster Designing','Pugazhendhi G','9876543214')">
+<h2>🎨 Poster Designing</h2>
+<p>👨 Pugazhendhi G</p>
+</div>
+
+<div class="card" onclick="showEvent('Debugging Challenge','Dinakaran S','9876543215')">
+<h2>⚡ Debugging</h2>
+<p>👨 Dinakaran S</p>
+</div>
+
+<div class="card" onclick="showEvent('Gaming Tournament','Prathap S','9876543216')">
+<h2>🎮 Gaming</h2>
+<p>👨 Prathap S</p>
+</div>
+
+</div>
+
+<div id="details" class="details">
+
+<h1 id="eventName">🎯 Event</h1>
+
+<h2>📜 Rules & Regulations</h2>
+
+<ul>
+<li>🎓 College ID card is mandatory.</li>
+<li>⏰ Report 30 minutes before the event.</li>
+<li>📱 Mobile phones must be silent.</li>
+<li>🚫 Malpractice is not allowed.</li>
+<li>🏆 Judges' decision is final.</li>
+</ul>
+
+<br>
+
+<h2>📅 Event Details</h2>
+
+<p>📆 Date: 15 August 2026</p>
+<p>⏰ Time: 10:00 AM</p>
+<p>📍 Venue: Seminar Hall</p>
+
+<br>
+
+<h2>👩 Coordinator</h2>
+
+<p id="coordinator"></p>
+<p id="phone"></p>
+
+<br>
+
+<button onclick="showRegister()">
+📝 Register Now
+</button>
+
+</div>
+
+<div id="register">
+
+<h1>📝 Event Registration</h1>
+
+<input type="text" placeholder="👤 Full Name">
+
+<input type="text" placeholder="🏫 College Name">
+
+<input type="text" placeholder="🎓 Department">
+
+<input type="email" placeholder="📧 Email">
+
+<input type="text" placeholder="📱 Mobile Number">
+
+<select>
+<option>🎯 Select Event</option>
+<option>📄 Paper Presentation</option>
+<option>💻 Web Designing</option>
+<option>🧠 Technical Quiz</option>
+<option>🎤 Connections</option>
+<option>🎨 Poster Designing</option>
+<option>⚡ Debugging</option>
+<option>🎮 Gaming Tournament</option>
+</select>
+
+<button onclick="successPage()">
+🎉 Submit Registration
+</button>
+
+</div>
+
+<div id="success" class="success">
+
+<h1>🎊 Registration Successful 🎊</h1>
+
+<h2>🏆 Thank You For Registering!</h2>
+
+<p>🎉 Welcome to TECHFEST 2026 🎉</p>
+
+<p>📧 Confirmation Generated Successfully</p>
+
+<div style="font-size:60px;">
+🎉🎈🏆🎊🚀
+</div>
+
+</div>
+
+<script>
+
+function showEvent(name,coord,phone){
+
+document.getElementById("details").style.display="block";
+
+document.getElementById("eventName").innerHTML="🎯 "+name;
+
+document.getElementById("coordinator").innerHTML="👩 Coordinator : "+coord;
+
+document.getElementById("phone").innerHTML="📞 Contact : "+phone;
+
+window.scrollTo(0,600);
+
+}
+
+function showRegister(){
+
+document.getElementById("register").style.display="block";
+
+window.scrollTo(0,1200);
+
+}
+
+function successPage(){
+
+document.getElementById("success").style.display="block";
+
+window.scrollTo(0,1800);
+
+}
+
+</script>
+
+</body>
+</html>

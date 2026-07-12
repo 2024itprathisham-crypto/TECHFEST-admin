@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔒 TECHFEST 2026 Admin Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fc;
+}
+
+.header{
+background:linear-gradient(90deg,#6c5ce7,#e84393);
+color:white;
+padding:25px;
+text-align:center;
+}
+
+.header h1{
+font-size:35px;
+}
+
+.logout{
+background:red;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.dashboard{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+text-align:center;
+}
+
+.card h2{
+font-size:40px;
+color:#6c5ce7;
+}
+
+.section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+}
+
+table th{
+background:#6c5ce7;
+color:white;
+padding:12px;
+}
+
+table td{
+padding:12px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+.btn{
+padding:8px 15px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+color:white;
+}
+
+.edit{
+background:orange;
+}
+
+.delete{
+background:red;
+}
+
+.add{
+background:green;
+margin-bottom:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>🔒 Admin Dashboard</h1>
+<p>College Symposium & Event Management Portal</p>
+
+<button class="logout" onclick="logout()">
+🚪 Logout
+</button>
+</div>
+
+<div class="dashboard">
+
+<div class="card">
+<h2>7</h2>
+<p>🎯 Total Events</p>
+</div>
+
+<div class="card">
+<h2>0</h2>
+<p>📝 Total Registrations</p>
+</div>
+
+<div class="card">
+<h2>700</h2>
+<p>💺 Total Seat Capacity</p>
+</div>
+
+<div class="card">
+<h2>700</h2>
+<p>✅ Seats Available</p>
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>🎯 Event Management</h2>
+
+<button class="btn add">
+➕ Add Event
+</button>
+
+<table>
+
+<tr>
+<th>Event</th>
+<th>Coordinator</th>
+<th>Seats</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>📄 Paper Presentation</td>
+<td>Sunitha</td>
+<td>100</td>
+<td>
+<button class="btn edit">Edit</button>
+<button class="btn delete">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>💻 Web Designing</td>
+<td>Roshini</td>
+<td>100</td>
+<td>
+<button class="btn edit">Edit</button>
+<button class="btn delete">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>🧠 Technical Quiz</td>
+<td>Pavithra</td>
+<td>100</td>
+<td>
+<button class="btn edit">Edit</button>
+<button class="btn delete">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>🎤 Connections</td>
+<td>Prathisha</td>
+<td>100</td>
+<td>
+<button class="btn edit">Edit</button>
+<button class="btn delete">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>🎨 Poster Designing</td>
+<td>Pugazhendhi</td>
+<td>100</td>
+<td>
+<button class="btn edit">Edit</button>
+<button class="btn delete">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>⚡ Debugging Challenge</td>
+<td>Dinakaran</td>
+<td>100</td>
+<td>
+<button class="btn edit">Edit</button>
+<button class="btn delete">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>🎮 Gaming Tournament</td>
+<td>Prathap</td>
+<td>100</td>
+<td>
+<button class="btn edit">Edit</button>
+<button class="btn delete">Delete</button>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="section">
+
+<h2>👨‍🎓 Participant Registrations</h2>
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>College</th>
+<th>Department</th>
+<th>Event</th>
+</tr>
+
+<tr>
+<td>No Registrations Yet</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+</tr>
+
+</table>
+
+</div>
+
+<script>
+
+function logout(){
+window.location.href="index.html";
+}
+
+</script>
+
+</body>
+</html>
